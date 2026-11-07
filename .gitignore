@@ -1,0 +1,16 @@
+*.env
+.env
+*.pyc
+__pycache__/
+
+# Secrets
+secret.key
+*.key
+
+# Protected data
+protected_folder/
+protected_folder_encrypted/
+
+# Biometric / user data
+pkls/
+shadowvault.db
